@@ -1,0 +1,11 @@
+ZenTrackV2 — Working Snapshot
+Date: 2025-10-30
+Notes:
+- Runtime-injected Currency dropdown (GBP/EUR/USD) + Amount textbox
+- Robust culture-aware parsing & formatting
+- SQL parameter for @ConValue uses DECIMAL(18,2) with explicit Precision/Scale
+- Fallback to NumericUpDown removed from user flow; kept only as last resort
+- Designer remains original (avoids corruption)
+Intended restore path: C:\Users\ashipley\source\repos\ZenTrackV2
+
+- Combined build: retains runtime currency controls + stores CurrencyCode in INSERT. Migration script added/verified.
